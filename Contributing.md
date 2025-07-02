@@ -1,7 +1,3 @@
-Here’s a sample contributing guide tailored for the hrace009/PW-Panel repository. You can place this content in a file named CONTRIBUTING.md in your repository root:
-
----
-
 # Contributing to PW-Panel
 
 Thank you for your interest in contributing to Perfect World User Panel! Contributions are welcome and appreciated. Please read the following guidelines to help us maintain a high standard of quality and collaboration.
